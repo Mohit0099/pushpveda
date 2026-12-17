@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="images/logo.jpg">
+<title>Pushpveda | Makhana &amp; Dry Fruits for Everyday Snacking</title>
+<meta name="description" content="Explore Pushpveda makhana, almonds, cashews and pistachios. Choose your pack size and quantity and send your order on WhatsApp.">
+<link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script>
+<script defer src="shop.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<symbol id="wa" viewBox="0 0 24 24">
+<path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 17a10 10 0 1 1 3.1 3.4L2 22Z"/>
+<path fill="currentColor" d="M8 6.5q-3 2.2 0 6.4t7 4.5q3-.4 2.6-3l-3-1.4-1.5 1.6q-3-1.6-3.8-3.9l1.2-1.4-1.3-2.8Z"/>
+</symbol></svg>
+<header><div class="wrap bar">
+<a class="logo" href="#"><img src="images/logo.jpg" alt="">Pushpveda</a>
+<nav><a href="#products" data-filter="Makhana">Makhana</a><a href="#products" data-filter="Dry Fruits">Dry Fruits</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="chat" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+</div></header>
+<main>
+<section class="hero">
+<img id="scene" alt="Pushpveda makhana and dry fruits with a bowl of makhana">
+<div class="wrap"><div class="intro">
+<div class="label">Pushpveda India</div>
+<h1>Makhana &amp;<br> Dry Fruits for<br> <em>Everyday Snacking</em></h1>
+<a class="btn" href="#products" data-filter="All">Shop Products <span aria-hidden="true">→</span></a>
+</div></div>
+</section>
+<section class="wrap catalog" id="products">
+<h2>Our Products</h2>
+<div class="filters" role="group" aria-label="Filter products"><button aria-pressed="true">All</button><button aria-pressed="false">Makhana</button><button aria-pressed="false">Dry Fruits</button></div>
+<div id="grid"></div>
+<p id="sample">Sample products and prices. Please confirm current details on WhatsApp.</p>
+</section>
+<section id="about"><div class="wrap info">
+<img id="pack" loading="lazy" alt="Original Pushpveda Premium Makhana and Dryfruits pouch">
+<div><h2>About Pushpveda</h2>
+<p>Pushpveda is an Indian snack brand offering makhana and dry fruits. Choose a small pack for your desk or a larger one to share over chai.</p>
+<h2>FAQs</h2>
+<details><summary>How do I place an order?</summary>Choose a pack and quantity, then tap Order on WhatsApp. Review your details, continue to WhatsApp and send the message. We’ll confirm availability and the final total in chat.</details>
+<details><summary>Do you deliver to my area?</summary>Include your six-digit PIN code so we can check delivery options and estimated arrival for your address.</details>
+<details><summary>Is delivery included in the subtotal?</summary>The subtotal covers the products only. We’ll confirm delivery charges on WhatsApp before you finalise your order.</details>
+</div></div></section>
+</main>
+<footer id="contact"><div class="wrap bar"><a class="logo" href="#"><img src="images/logo.jpg" alt="">Pushpveda</a><a class="chat" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Contact us on WhatsApp <span></span></a></div></footer>
+<dialog aria-labelledby="heading">
+<form>
+<button type="button" class="close" aria-label="Close order summary">×</button>
+<h2 id="heading">Order summary</h2>
+<h3 id="item"></h3>
+<dl><dt>Pack size</dt><dd></dd><dt>Quantity</dt><dd></dd><dt>Product subtotal</dt><dd></dd></dl>
+<label>Name (optional)<input name="customer" autocomplete="name" maxlength="80"></label>
+<label>Delivery PIN code (optional)<input name="pin" inputmode="numeric" autocomplete="postal-code" pattern="[1-9][0-9]{5}" maxlength="6" title="Enter a six-digit Indian PIN code"></label>
+<p>Send the prepared message in WhatsApp to confirm availability and delivery charges.</p>
+<button class="btn"><svg><use href="#wa"/></svg>Continue to WhatsApp</button>
+</form></dialog>
+</body></html>
